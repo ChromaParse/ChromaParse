@@ -1,4 +1,4 @@
-# 数据完整性设计实战：ChromaParse 如何通过 ALCOA+ 合规审计
+# 数据完整性设计实战：ChromaParse 如何通过 ALCOA+ 审计
 
 > **SEO 关键词：** ALCOA+数据完整性、GMP合规软件、药企数据审计工具、计算机化系统验证
 

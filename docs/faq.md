@@ -38,7 +38,7 @@ Excel (.xlsx)、CSV (.csv)、JSON (.json)、LIMS 标准 JSON。
 
 ## 合规相关
 
-### 满足 21 CFR Part 11 要求吗？
+### ChromaParse 能帮助满足 21 CFR Part 11 要求吗？
 
 是的。审计日志仅追加、操作员身份标识、SHA-256 完整性校验、确定性输出。
 

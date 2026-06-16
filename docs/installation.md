@@ -15,12 +15,6 @@
 无需安装，打开 [ChromaParse.com](https://chromaparse.com) 即可使用。
 所有数据在浏览器本地处理，不上传任何文件到云端。
 
-## pip 安装
-
-```bash
-pip install chromaparse
-```
-
 ## Docker 部署
 
 ```bash
@@ -42,13 +36,3 @@ docker run -d \
 3. 按 Docker 部署方式启动
 
 所有模型文件预装在镜像中，无需额外下载。
-
-## 验证安装
-
-```bash
-chromaparse --version
-# 预期输出: ChromaParse v1.x.x
-
-chromaparse parse "sample.pdf" -o output.xlsx
-# 预期输出: 解析成功，已保存至 output.xlsx
-```

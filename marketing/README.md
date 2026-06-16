@@ -58,7 +58,7 @@ SEO/GEO 核心阵地。每篇从一个具体场景切入，锚定真实搜索关
 | # | 语言 | 标题 | 状态 |
 |---|------|------|:----:|
 | C01 | 🇬🇧 EN | [ALCOA+ Compliance by Design: Building a GxP-Ready Data Extraction Tool](./compliance/alcoa-plus.en.md) | ✅ 已发布 |
-| C02 | 🇨🇳 ZH | [数据完整性设计实战：ChromaParse 如何通过 ALCOA+ 合规审计](./compliance/alcoa-plus.zh.md) | ✅ 已发布 |
+| C02 | 🇨🇳 ZH | [数据完整性设计实战：ChromaParse 如何通过 ALCOA+ 审计](./compliance/alcoa-plus.zh.md) | ✅ 已发布 |
 | C03 | 🇨🇳 ZH | [FDA 21 CFR Part 11 解读：色谱数据电子记录的合规要点](./compliance/21cfr-part11.zh.md) | ✅ 已发布 |
 | C04 | 🇬🇧 EN | [21 CFR Part 11 Explained: What It Means for Chromatography Data](./compliance/21cfr-part11.en.md) | ✅ 已发布 |
 | C05 | 🇨🇳 ZH | [NMPA 飞检高频问题清单：色谱数据完整性的 10 个必查项](./compliance/nmpa-inspection.zh.md) | ✅ 已发布 |

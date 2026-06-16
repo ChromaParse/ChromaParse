@@ -1,6 +1,6 @@
 # ChromaParse — Turn Chromatography PDF Reports into Structured Data
 
-> **Automatically extract HPLC/GC peak data from Agilent, Waters, Thermo, and Shimadzu PDF reports into Excel, CSV, or LIMS-ready JSON — 100% offline, ALCOA+ compliant, with bidirectional traceability.**
+> **Automatically extract HPLC/GC peak data from Agilent, Waters, Thermo, and Shimadzu PDF reports into Excel, CSV, or LIMS-ready JSON — 100% offline, ALCOA+ aligned, with bidirectional traceability.**
 
 ---
 
@@ -261,7 +261,7 @@ No external API calls, no telemetry, no cloud dependencies, runs on air-gapped n
 | Shimadzu LabSolutions report parsing | Complete |
 | Generic tabular PDF fallback (Docling AI) | Complete |
 | Bidirectional traceability (click, PDF highlight) | Complete |
-| ALCOA+ compliance audit log | Complete |
+| ALCOA+ audit log | Complete |
 | 5 automatic data validation checks | Complete |
 | Confidence scoring (green/yellow/red) | Complete |
 | One-click compliance audit package (ZIP) | Complete |
