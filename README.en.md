@@ -104,11 +104,24 @@ Every extracted number is linked to its precise coordinate in the original PDF. 
 
 ### Confidence Scoring
 
+Each extraction batch comes with a confidence score (0-100%) that automatically flags data quality tiers to guide the review workflow:
+
 | Score | Badge | Action |
 |-------|:-----:|--------|
 | >=92% | Green | High confidence, ready for release |
 | 80-92% | Yellow | Medium confidence, review recommended |
 | <80% | Red | Low confidence, requires human verification |
+
+The score is a weighted composite of the following dimensions:
+
+| Dimension | Weight | Description |
+|-----------|:------:|-------------|
+| **Parser confidence** | High | Vendor-specific > generic pdfplumber > Docling AI > OCR |
+| **Vendor match strength** | Medium | Keyword fingerprint hits, PDF structural match |
+| **Validation pass rate** | High | Results from 5 automatic checks (area % sum, RT monotonicity, etc.) |
+| **Field completeness** | Medium | Non-null ratio of critical fields (RT, area, area%) |
+| **Row count sanity** | Low | Peak count within reasonable range, filtering noise |
+| **Historical hit rate** | Low | Past success rate for the same vendor format
 
 ### Automatic Data Validation
 
