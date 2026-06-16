@@ -1,4 +1,4 @@
-# ChromaParse — Turn Chromatography PDF Reports into Structured Data
+﻿# ChromaParse — Turn Chromatography PDF Reports into Structured Data
 
 > **Automatically extract HPLC/GC peak data from Agilent, Waters, Thermo, and Shimadzu PDF reports into Excel, CSV, or LIMS-ready JSON — supports both cloud SaaS and enterprise private deployment to meet diverse compliance needs, ALCOA+ aligned, with bidirectional traceability.**
 
@@ -41,7 +41,7 @@ ChromaParse solves all three. It is a **security-first, compliance-ready** tool 
 For pharmaceutical companies that mandate air-gapped environments or strictly prohibit data from leaving the internal network.
 - **100% on-premise** — runs entirely within your isolated network or private server
 - **Seamless internal integration** — connect directly to your local LIMS/ELN via REST API
-- **For enterprise deployment:** see [Deployment Guide](https://chromaparse.com/deploy).
+- **For enterprise deployment:** see [Deployment Guide](https://chromaparse.com).
 
 ---
 

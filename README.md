@@ -1,4 +1,4 @@
-# ChromaParse —— 色谱 PDF 报告一键转结构化数据
+﻿# ChromaParse —— 色谱 PDF 报告一键转结构化数据
 
 > **自动识别 Agilent、Waters、Thermo、岛津 等主流色谱工作站 PDF 报告，提取保留时间、峰面积、峰高等峰表数据，导出为 Excel / CSV / LIMS 标准 JSON —— 支持云端 SaaS 与企业私有化部署，满足不同级别数据合规要求，ALCOA+ 原则设计，双向溯源。**
 
@@ -41,7 +41,7 @@ ChromaParse 专门解决这三个问题。它是一个**安全优先、合规就
 对于有严格内网物理隔离要求、IT 政策禁止业务数据出站的药企，我们提供本地化部署方案。
 - **100% 局域网运行：** 部署在企业自有服务器，断网环境正常使用
 - **无缝对接内部系统：** 通过 REST API 直接集成至本地 LIMS/ELN
-- **详情请查看：** [部署指南](https://chromaparse.com/deploy)
+- **详情请查看：** [部署指南](https://chromaparse.com)
 
 ---
 
