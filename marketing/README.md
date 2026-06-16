@@ -104,7 +104,7 @@ SEO/GEO 核心阵地。每篇从一个具体场景切入，锚定真实搜索关
 |---|------|------|:----:|
 | T01 | 🇬🇧 EN | [How ChromaParse's Dual-Engine Architecture Ensures 97%+ Accuracy](./technology/dual-engine.en.md) | ✅ 已发布 |
 | T02 | 🇨🇳 ZH | [双引擎＋双向溯源：ChromaParse 如何做到 97%+ 解析准确率](./technology/dual-engine.zh.md) | ✅ 已发布 |
-| T03 | 🇨🇳 ZH | [药企数据为什么不能上传到公网？ChromaParse 的完全离线方案](./technology/offline-security.zh.md) | ✅ 已发布 |
+| T03 | 🇨🇳 ZH | [药企数据为什么不能上传到公网？ChromaParse 的本地私有化方案](./technology/offline-security.zh.md) | ✅ 已发布 |
 | T04 | 🇬🇧 EN | [Why Offline-First Matters for Pharma Data: ChromaParse's Security Architecture](./technology/offline-security.en.md) | ✅ 已发布 |
 ---
 
@@ -129,7 +129,7 @@ SEO/GEO 核心阵地。每篇从一个具体场景切入，锚定真实搜索关
 
 所有宣传文章遵循以下原则：
 
-1. **痛点第一句** — 开头直接点明用户痛苦场景
+1. **痛点首句** — 开头直接点明用户痛苦场景
 2. **SEO 自然嵌入** — 核心关键词出现在标题、H2、首段、末段
 3. **场景驱动** — 不说功能，说"什么情况下你会遇到这个问题"
 4. **数据说话** — 尽量使用具体数字（"3 天 → 1 小时"、"97% 准确率"）

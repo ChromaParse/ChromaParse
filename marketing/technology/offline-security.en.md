@@ -56,4 +56,4 @@ No network permissions to negotiate. No data processing agreements to sign. **Wh
 
 ---
 
-*ChromaParse — Your data never leaves your computer.*
+*ChromaParse — Enterprise data remains secure in your private environment.*

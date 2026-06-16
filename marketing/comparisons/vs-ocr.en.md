@@ -74,7 +74,7 @@ Most chromatography peak tables have no visible borders — columns are whitespa
 
 ### Problem 4: Pharma needs more than OCR accuracy
 
-Even with 100% accurate OCR, pharma needs:
+Even with highly accurate OCR, pharma needs:
 - **Coordinate-level traceability** — prove where each number came from
 - **Integrity verification** — SHA-256 hash proof of original PDF
 - **Attribution** — who performed the extraction?

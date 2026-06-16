@@ -23,7 +23,7 @@ Agilent、Waters、Thermo、岛津——四大色谱工作站厂商的软件都�
 
 ## ChromaParse 是什么
 
-ChromaParse 是一个完全离线、合规优先的色谱 PDF 解析工具。它能自动识别各大厂商的色谱报告，将峰表数据提取为结构化的 Excel/CSV 文件。
+ChromaParse 是一个支持本地私有部署、合规优先的色谱 PDF 解析工具。它能自动识别各大厂商的色谱报告，将峰表数据提取为结构化的 Excel/CSV 文件。
 
 ### 支持的仪器厂商
 

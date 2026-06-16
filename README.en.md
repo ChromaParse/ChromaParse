@@ -1,6 +1,6 @@
 # ChromaParse — Turn Chromatography PDF Reports into Structured Data
 
-> **Automatically extract HPLC/GC peak data from Agilent, Waters, Thermo, and Shimadzu PDF reports into Excel, CSV, or LIMS-ready JSON — 100% offline, ALCOA+ aligned, with bidirectional traceability.**
+> **Automatically extract HPLC/GC peak data from Agilent, Waters, Thermo, and Shimadzu PDF reports into Excel, CSV, or LIMS-ready JSON — supports both cloud SaaS and enterprise private deployment to meet diverse compliance needs, ALCOA+ aligned, with bidirectional traceability.**
 
 ---
 
@@ -26,19 +26,22 @@ Every day in pharmaceutical QC labs, CROs, and contract testing facilities, anal
 2. **No audit trail** — when an auditor asks "where did this number come from in the original PDF?", there is no verifiable answer
 3. **Vendor lock-in** — each instrument brand outputs a different PDF format, requiring analysts to learn multiple software interfaces
 
-ChromaParse solves all three. It is a **local-first, compliance-ready** tool that automatically identifies the instrument vendor, extracts peak data with sub-millisecond precision, and produces an ALCOA+ compliant evidence package — all without sending data to the cloud.
+ChromaParse solves all three. It is a **security-first, compliance-ready** tool that automatically identifies the instrument vendor, extracts peak data with sub-millisecond precision, and produces an ALCOA+ compliant evidence package — all without sending data to the cloud.
 
 ---
 
 ## Quick Start
 
+### ☁️ Cloud SaaS Mode (Ready to Use)
 ➡️ **Visit [ChromaParse.com](https://chromaparse.com) to start extracting data from your chromatography PDFs immediately.**
+- **No installation required** — works entirely in your browser with full extraction capabilities
+- **Built-in compliance** — features ALCOA+ audit trails and bidirectional traceability out of the box
 
-- **No installation required** — works entirely in your browser
-- **No data leaves your machine** — all processing is local
-- **No account needed** — just upload a PDF and get your data
-
-For enterprise deployment: see [Deployment Guide](https://chromaparse.com/deploy).
+### 🔒 Enterprise Private Deployment (Absolute Isolation)
+For pharmaceutical companies that mandate air-gapped environments or strictly prohibit data from leaving the internal network.
+- **100% on-premise** — runs entirely within your isolated network or private server
+- **Seamless internal integration** — connect directly to your local LIMS/ELN via REST API
+- **For enterprise deployment:** see [Deployment Guide](https://chromaparse.com/deploy).
 
 ---
 
@@ -246,7 +249,7 @@ No external API calls, no telemetry, no cloud dependencies, runs on air-gapped n
         |              +-------------+-------------+
         v              v                           v
    Vendor Parser    pdfplumber               --backend docling
-   (~100% accuracy)  generic fallback         (on-demand AI)
+   (>99% accuracy)   generic fallback         (on-demand AI)
                      (fast, precise)       +-------+-------+
                                             v               v
                                         Tables -> docling  Metadata -> pdfplumber
