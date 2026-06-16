@@ -80,6 +80,7 @@ SEO/GEO 核心阵地。每篇从一个具体场景切入，锚定真实搜索关
 站在行业高度，建立思想领导力（Thought Leadership）。
 
 | # | 语言 | 标题 | 状态 |
+|---|------|------|:----:|
 | I01 | 🇨🇳 ZH | [我搜遍 GitHub 和 Chromatography Forum，发现色谱 PDF 解析这个市场是空白的](./industry/market-gap-analysis.zh.md) | ✅ 已发布 |
 | I02 | 🇬🇧 EN | [Why Pharma Labs Are Still Doing Manual Data Entry in 2025 — And How to Fix It](./industry/why-manual-still-exists.en.md) | ✅ 已发布 |
 | I03 | 🇨🇳 ZH | [药企 IT 部门最头疼的三件事：LIMS 对接、历史数据、合规审计](./industry/it-pain-points.zh.md) | ✅ 已发布 |
