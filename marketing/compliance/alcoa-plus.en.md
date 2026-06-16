@@ -113,6 +113,8 @@ ChromaParse runs entirely on the user's machine:
 - **Validation engineers** documenting software for CSV
 - **Regulatory affairs** preparing for FDA, NMPA, EMA, or MHRA inspections
 
+➡️ **Try it free:** Visit [ChromaParse.com](https://chromaparse.com) — no install, no data leaves your machine.
+
 ---
 
 *ChromaParse — ALCOA+ compliance isn't a feature. It's the architecture.*

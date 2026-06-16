@@ -27,7 +27,15 @@ Must uniquely identify an individual with date and time.
 
 ### How ChromaParse Helps
 
-ChromaParse focuses on the most commonly overlooked Part 11 gap in chromatography data workflows — the evidence chain from PDF to structured data.
+ChromaParse addresses the most commonly overlooked Part 11 gap in chromatography data workflows — the evidence chain from PDF to structured data.
+
+| Part 11 Requirement | ChromaParse Capability |
+|---------------------|------------------------|
+| **Section 11.10(a) Accuracy & Validation** | Dual-engine extraction + 5-point data quality checks + confidence scoring |
+| **Section 11.10(d) Access Control** | Operator attribution required before any actions |
+| **Section 11.10(e) Audit Trails** | Secure, automatically-recorded append-only audit trail logging |
+| **Section 11.10(g) Readability & Retention** | Open data format export (JSON/XLSX/TXT) + SHA-256 hash preservation |
+| **Section 11.10(h) Electronic Signature** | Row-level review status (Approved/Flagged/Pending) with timestamps |
 
 ➡️ **Try it free:** Visit [ChromaParse.com](https://chromaparse.com) — no install, no data leaves your machine.
 

@@ -1,4 +1,4 @@
-# ChromaParse: Turn Chromatography PDF Reports into Structured Data in Seconds
+﻿# ChromaParse: Turn Chromatography PDF Reports into Structured Data in Seconds
 
 > **Keywords:** chromatography PDF to Excel, HPLC data extraction, GC peak area extractor, laboratory data automation
 
@@ -81,4 +81,4 @@ Upload a PDF, get your data. That's it.
 
 *ChromaParse — Free your chromatography data from PDF prison.*
 
-🔗 [ChromaParse.com](https://chromaparse.com) · [Documentation](https://chromaparse.com)
+🔗 [ChromaParse.com](https://chromaparse.com) · [Documentation](https://github.com/ChromaParse/ChromaParse/issues)
