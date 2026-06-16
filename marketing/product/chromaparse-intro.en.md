@@ -73,7 +73,7 @@ ChromaParse is an **offline-first, compliance-ready** tool that automatically re
 
 ## Get Started
 
-➡️ **Try it free:** Visit [ChromaParse.com](https://chromaparse.com) — no install, no data leaves your machine.
+➡️ **Try it free:** Visit [ChromaParse.com](https://chromaparse.com) for an online trial, or choose local deployment to keep data within your network.
 
 Upload a PDF, get your data. That's it.
 

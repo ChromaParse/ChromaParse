@@ -33,6 +33,6 @@ Even if a tool extracts data correctly, the QA reviewer needs confidence scores,
 | Multiple formats | Auto-detect + unified output |
 | QA can't trust | Confidence scoring + traceability + audit log |
 
-➡️ **Try it free:** Visit [ChromaParse.com](https://chromaparse.com) — no install, no data leaves your machine.
+➡️ **Try it free:** Visit [ChromaParse.com](https://chromaparse.com) for an online trial, or choose local deployment to keep data within your network.
 
 *Making manual data entry in pharma labs a choice, not a necessity.*

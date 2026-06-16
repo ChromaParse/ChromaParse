@@ -1,70 +1,8 @@
-# API 参考
+# REST API 参考
 
-## Python SDK
+本地 Docker 部署或局域网私有部署后，ChromaParse 容器服务会提供标准的 RESTful 接口，方便实验室 LIMS、ELN 等系统进行自动化数据对接与业务流集成：
 
-### 初始化
-
-```python
-from chromaparse import ChromaParse
-
-client = ChromaParse(
-    confidence_threshold=0.90,  # 最低置信度阈值
-    enable_ocr=True,            # 启用 OCR 扫描件支持
-    temp_dir="/tmp/chromaparse" # 临时目录
-)
-```
-
-### 解析 PDF
-
-```python
-result = client.parse("report.pdf")
-# 或传入二进制数据
-result = client.parse_bytes(pdf_bytes)
-# 或批量处理
-results = client.batch_parse(["r1.pdf", "r2.pdf", "r3.pdf"])
-```
-
-### 结果对象
-
-| 属性 | 类型 | 说明 |
-|:-----|:-----|:-----|
-| `peaks` | `List[Dict]` | 峰表数据列表 |
-| `metadata` | `Dict` | 样品元数据（样品名、进样时间、仪器等）|
-| `confidence` | `float` | 整体置信度评分 (0-1) |
-| `vendor` | `str` | 识别到的厂商名称 |
-| `engine` | `str` | 使用的解析引擎 |
-| `validations` | `List[Dict]` | 自动校验结果 |
-| `source_hash` | `str` | 源文件 SHA-256 哈希 |
-
-```python
-result.to_excel("output.xlsx")
-result.to_csv("output.csv")
-result.to_json("output.json")
-result.export_audit_package("audit_pkg.zip")
-```
-
-### 获取厂商列表
-
-```python
-vendor = client.detect_format("report.pdf")
-# 返回: "agilent" | "waters" | "thermo" | "shimadzu" | "unknown"
-
-vendors = client.list_supported_vendors()
-# 返回: ["agilent", "waters", "thermo", "shimadzu"]
-```
-
-## CLI 命令参考
-
-```bash
-chromaparse parse <file>         # 解析单个 PDF
-chromaparse batch <directory>    # 批量解析目录
-chromaparse audit <file>         # 生成合规审计包
-chromaparse vendors              # 列出支持厂商
-chromaparse config               # 查看/修改配置
-chromaparse --version            # 查看版本
-```
-
-## REST API
+## 接口说明
 
 本地部署后提供 REST 接口：
 

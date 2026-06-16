@@ -30,6 +30,6 @@ Walk into almost any mid-size QC lab: 3 Agilent HPLCs running ChemStation, 2 Wat
 
 Method transfer labs, QC labs with phased equipment purchases, merged sites, regulatory filing teams — all face the same multi-vendor challenge.
 
-➡️ **Try it free:** Visit [ChromaParse.com](https://chromaparse.com) — no install, no data leaves your machine.
+➡️ **Try it free:** Visit [ChromaParse.com](https://chromaparse.com) for an online trial, or choose local deployment to keep data within your network.
 
 *Your lab has many vendors. Your tool shouldn't have to.*

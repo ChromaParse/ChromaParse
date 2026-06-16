@@ -104,7 +104,7 @@ ChromaParse runs entirely on the user's machine:
 - **No user accounts** — no external authentication dependency
 - **Air-gap compatible** — works with zero internet access
 
-➡️ **Try it free:** Visit [ChromaParse.com](https://chromaparse.com) — no install, no data leaves your machine.
+➡️ **Try it free:** Visit [ChromaParse.com](https://chromaparse.com) for an online trial, or choose local deployment to keep data within your network.
 
 ## Who This Matters To
 
@@ -113,7 +113,7 @@ ChromaParse runs entirely on the user's machine:
 - **Validation engineers** documenting software for CSV
 - **Regulatory affairs** preparing for FDA, NMPA, EMA, or MHRA inspections
 
-➡️ **Try it free:** Visit [ChromaParse.com](https://chromaparse.com) — no install, no data leaves your machine.
+➡️ **Try it free:** Visit [ChromaParse.com](https://chromaparse.com) for an online trial, or choose local deployment to keep data within your network.
 
 ---
 

@@ -50,7 +50,7 @@ All processing is local. No data leaves the machine. No external API calls. No u
 
 ## Try It Now
 
-➡️ **Try it free:** Visit [ChromaParse.com](https://chromaparse.com) — no install, no data leaves your machine.
+➡️ **Try it free:** Visit [ChromaParse.com](https://chromaparse.com) for an online trial, or choose local deployment to keep data within your network.
 
 No network permissions to negotiate. No data processing agreements to sign. **Where your data lives is where it's processed.**
 

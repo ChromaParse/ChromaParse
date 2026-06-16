@@ -35,4 +35,4 @@ Processing: ~4 hours for 2,800 PDFs. 99.6% accuracy. Only 34 files (1.2%) requir
 
 > *This case study is based on real project scenarios. Core data reflects industry benchmarks; client details have been anonymized.*
 
-➡️ **Try it free:** Visit [ChromaParse.com](https://chromaparse.com) — no install, no data leaves your machine.
+➡️ **Try it free:** Visit [ChromaParse.com](https://chromaparse.com) for an online trial, or choose local deployment to keep data within your network.

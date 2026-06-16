@@ -40,7 +40,7 @@ We analyzed FDA Warning Letters issued to pharmaceutical QC laboratories over th
 | Transcription errors undetected | 5 automatic checks + confidence scoring |
 | Electronic signatures inadequate | Per-action operator attribution |
 
-➡️ **Try it free:** Visit [ChromaParse.com](https://chromaparse.com) — no install, no data leaves your machine.
+➡️ **Try it free:** Visit [ChromaParse.com](https://chromaparse.com) for an online trial, or choose local deployment to keep data within your network.
 
 ---
 

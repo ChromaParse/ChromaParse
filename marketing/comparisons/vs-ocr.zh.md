@@ -100,7 +100,7 @@
 
 ## 🔗 如果你试过通用工具但不满意
 
-➡️ **立即体验：** 打开 [ChromaParse.com](https://chromaparse.com) 免费试用，无需安装，数据不出本机。
+➡️ **立即体验：** 打开 [ChromaParse.com](https://chromaparse.com) 在线试用，或选择本地部署保障数据不出内网。
 
 ChromaParse 不是通用 OCR 的替代品——它是专门为色谱 PDF 设计的解析引擎。在色谱报告这个特定场景上，通用工具和专用工具之间的差距是质的区别。
 

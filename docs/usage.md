@@ -19,62 +19,9 @@
 | LIMS JSON (.json) | 标准化 JSON Schema | LIMS 系统对接 |
 | 审计包 (.zip) | 含 Excel + 审计日志 + Hash + 校验报告 | 合规检查准备 |
 
-## CLI 命令行
-
-```bash
-# 解析单个 PDF
-chromaparse parse "report.pdf" -o result.xlsx
-
-# 批量解析 PDF 目录
-chromaparse batch ./reports/ -o ./output/
-
-# 指定输出格式
-chromaparse parse "report.pdf" --format json -o result.json
-
-# 生成合规审计包
-chromaparse audit "report.pdf" -o audit_pkg.zip
-
-# 查看支持厂商列表
-chromaparse vendors
-```
-
-### CLI 选项
-
-| 参数 | 说明 |
-|:----|:----|
-| `-o, --output` | 输出路径 |
-| `--format` | 输出格式：xlsx / csv / json / lims-json |
-| `--confidence` | 最低置信度阈值（默认 0.0）|
-| `--vendor` | 强制指定厂商，跳过自动识别 |
-| `--verbose` | 详细日志输出 |
-
-## Python SDK
-
-```python
-from chromaparse import ChromaParse
-
-# 初始化
-client = ChromaParse()
-
-# 解析 PDF
-result = client.parse("report.pdf")
-
-# 获取峰表
-peaks = result.peaks  # List[Dict]
-print(f"提取到 {len(peaks)} 个峰")
-
-# 获取置信度
-print(f"置信度: {result.confidence}")
-
-# 导出数据
-result.to_excel("output.xlsx")
-result.to_json("output.json")
-
-# 生成审计包
-result.export_audit_package("audit_pkg.zip")
-```
-
 ## 配置
+
+私有云部署或本地 Docker 运行时，支持在容器启动时通过环境变量配置以下核心参数：
 
 | 配置项 | 默认值 | 说明 |
 |:-------|:------:|:-----|

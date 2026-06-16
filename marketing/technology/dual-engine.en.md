@@ -34,6 +34,6 @@ Upload PDF -> Read first 3 pages -> Vendor fingerprint -> Check text layer
 | 80-92% | Yellow | Medium confidence |
 | <80% | Red | Low confidence |
 
-➡️ **Try it free:** Visit [ChromaParse.com](https://chromaparse.com) — no install, no data leaves your machine.
+➡️ **Try it free:** Visit [ChromaParse.com](https://chromaparse.com) for an online trial, or choose local deployment to keep data within your network.
 
 *The right engine for every PDF, automatically.*

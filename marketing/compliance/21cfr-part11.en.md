@@ -37,7 +37,7 @@ ChromaParse addresses the most commonly overlooked Part 11 gap in chromatography
 | **Section 11.10(g) Readability & Retention** | Open data format export (JSON/XLSX/TXT) + SHA-256 hash preservation |
 | **Section 11.10(h) Electronic Signature** | Row-level review status (Approved/Flagged/Pending) with timestamps |
 
-➡️ **Try it free:** Visit [ChromaParse.com](https://chromaparse.com) — no install, no data leaves your machine.
+➡️ **Try it free:** Visit [ChromaParse.com](https://chromaparse.com) for an online trial, or choose local deployment to keep data within your network.
 
 ---
 

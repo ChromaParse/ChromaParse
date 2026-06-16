@@ -41,6 +41,6 @@ You're the QA manager. The phone rings: "FDA just announced a surveillance inspe
 
 100% offline, no cloud dependency, works on air-gapped networks.
 
-➡️ **Try it free:** Visit [ChromaParse.com](https://chromaparse.com) — no install, no data leaves your machine.
+➡️ **Try it free:** Visit [ChromaParse.com](https://chromaparse.com) for an online trial, or choose local deployment to keep data within your network.
 
 *Good data without proof isn't good enough in a regulated lab.*

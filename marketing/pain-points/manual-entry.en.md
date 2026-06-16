@@ -37,6 +37,6 @@ Every major vendor outputs PDF reports — but none make it easy to get data out
 | ~3 errors per batch | 0 errors + automatic alerts |
 | No audit trail | Full audit log + PDF traceability |
 
-➡️ **Try it free:** Visit [ChromaParse.com](https://chromaparse.com) — no install, no data leaves your machine.
+➡️ **Try it free:** Visit [ChromaParse.com](https://chromaparse.com) for an online trial, or choose local deployment to keep data within your network.
 
 *Stop typing. Start analyzing.*

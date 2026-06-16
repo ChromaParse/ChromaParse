@@ -100,7 +100,7 @@ Generic tools provide none of these.
 
 ## 🔗 If You've Tried OCR and Found It Lacking
 
-➡️ **Try it now:** Visit [ChromaParse.com](https://chromaparse.com) for a free trial — no install, no data leaves your machine.
+➡️ **Try it now:** Visit [ChromaParse.com](https://chromaparse.com) for an online trial, or choose local deployment to keep data within your network.
 
 ChromaParse isn't a general-purpose OCR tool. It's a chromatography-specific parsing engine. For peak tables in particular, the gap between generic and specialized is the difference between manual rework and automated extraction.
 

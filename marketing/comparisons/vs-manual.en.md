@@ -94,7 +94,7 @@ The biggest value isn't time saved — it's eliminating the error source at the 
 
 ## How Big Is Your Lab's Gap?
 
-➡️ **Try it free:** Visit [ChromaParse.com](https://chromaparse.com) — no install, no data leaves your machine.
+➡️ **Try it free:** Visit [ChromaParse.com](https://chromaparse.com) for an online trial, or choose local deployment to keep data within your network.
 
 Grab one report from your desk. Time it. See how long it takes. Then count how many more reports you have today.
 

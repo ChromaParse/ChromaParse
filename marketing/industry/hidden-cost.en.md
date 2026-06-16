@@ -35,6 +35,6 @@ Manual transcription error rate: 0.2-0.5%. Cost of one error investigation: $500
 
 Annual savings: $228K-$776K. Payback period: Immediate.
 
-➡️ **Try it free:** Visit [ChromaParse.com](https://chromaparse.com) — no install, no data leaves your machine.
+➡️ **Try it free:** Visit [ChromaParse.com](https://chromaparse.com) for an online trial, or choose local deployment to keep data within your network.
 
 *The most expensive data entry is the kind you don't realize you're paying for.*
